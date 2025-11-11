@@ -7,6 +7,22 @@
 
 ---
 
+## How to Compile & Run
+
+### C++
+```bash
+g++ -std=c++17 -O2 -o out sorting/bubble_sort.cpp
+./out
+```
+
+### Python
+```bash
+python sorting/bubble_sort.py
+python graphs/shortest_paths.py
+```
+
+---
+
 ## Resources
 
 - [CLRS — Introduction to Algorithms](https://mitpress.mit.edu/9780262046305/)
