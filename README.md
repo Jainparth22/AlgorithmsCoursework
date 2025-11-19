@@ -7,6 +7,26 @@
 
 ---
 
+## Contents
+
+| Category | Algorithms | Languages | Status |
+|----------|-----------|-----------|--------|
+| Sorting | Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix | C++ & Python | ✅ Done |
+
+Every file has built-in tests: Python files use `assert` and print `All tests passed!`.
+
+---
+
+## Structure
+
+```
+AlgorithmsCoursework/
+├── sorting/         # 8 algorithms, each as .cpp + .py
+└── README.md
+```
+
+---
+
 ## How to Compile & Run
 
 ### C++
@@ -20,6 +40,21 @@ g++ -std=c++17 -O2 -o out sorting/bubble_sort.cpp
 python sorting/bubble_sort.py
 python graphs/shortest_paths.py
 ```
+
+---
+
+## Complexity Reference
+
+| Algorithm | Best | Average | Worst | Space | Stable |
+|-----------|------|---------|-------|-------|--------|
+| Bubble Sort | O(n) | O(n²) | O(n²) | O(1) | ✅ |
+| Selection Sort | O(n²) | O(n²) | O(n²) | O(1) | ❌ |
+| Insertion Sort | O(n) | O(n²) | O(n²) | O(1) | ✅ |
+| Merge Sort | O(n log n) | O(n log n) | O(n log n) | O(n) | ✅ |
+| Quick Sort | O(n log n) | O(n log n) | O(n²) | O(log n) | ❌ |
+| Heap Sort | O(n log n) | O(n log n) | O(n log n) | O(1) | ❌ |
+| Counting Sort | O(n+k) | O(n+k) | O(n+k) | O(n+k) | ✅ |
+| Radix Sort | O(d(n+b)) | O(d(n+b)) | O(d(n+b)) | O(n+b) | ✅ |
 
 ---
 
