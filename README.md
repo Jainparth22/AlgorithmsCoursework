@@ -12,6 +12,7 @@
 | Category | Algorithms | Languages | Status |
 |----------|-----------|-----------|--------|
 | Sorting | Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix | C++ & Python | ✅ Done |
+| Searching | Linear, Binary, Interpolation | C++ & Python | ✅ Done |
 
 Every file has built-in tests: Python files use `assert` and print `All tests passed!`.
 
@@ -22,6 +23,7 @@ Every file has built-in tests: Python files use `assert` and print `All tests pa
 ```
 AlgorithmsCoursework/
 ├── sorting/         # 8 algorithms, each as .cpp + .py
+├── searching/       # linear, binary, interpolation (.cpp + .py)
 └── README.md
 ```
 
@@ -55,6 +57,9 @@ python graphs/shortest_paths.py
 | Heap Sort | O(n log n) | O(n log n) | O(n log n) | O(1) | ❌ |
 | Counting Sort | O(n+k) | O(n+k) | O(n+k) | O(n+k) | ✅ |
 | Radix Sort | O(d(n+b)) | O(d(n+b)) | O(d(n+b)) | O(n+b) | ✅ |
+| Linear Search | O(1) | O(n) | O(n) | O(1) | — |
+| Binary Search | O(1) | O(log n) | O(log n) | O(1) | — |
+| Interpolation Search | O(1) | O(log log n) | O(n) | O(1) | — |
 
 ---
 
