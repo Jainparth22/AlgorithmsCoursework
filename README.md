@@ -13,6 +13,7 @@
 |----------|-----------|-----------|--------|
 | Sorting | Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix | C++ & Python | ✅ Done |
 | Searching | Linear, Binary, Interpolation | C++ & Python | ✅ Done |
+| Trees | BST, AVL rotations, Segment Tree | Python | ✅ Done |
 
 Every file has built-in tests: Python files use `assert` and print `All tests passed!`.
 
@@ -24,6 +25,7 @@ Every file has built-in tests: Python files use `assert` and print `All tests pa
 AlgorithmsCoursework/
 ├── sorting/         # 8 algorithms, each as .cpp + .py
 ├── searching/       # linear, binary, interpolation (.cpp + .py)
+├── trees/           # bst.py, avl.py, segment_tree.py
 └── README.md
 ```
 
