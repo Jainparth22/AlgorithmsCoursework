@@ -13,6 +13,7 @@
 |----------|-----------|-----------|--------|
 | Sorting | Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix | C++ & Python | ✅ Done |
 | Searching | Linear, Binary, Interpolation | C++ & Python | ✅ Done |
+| Graph | BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, Kruskal, Prim | Python | ✅ Done |
 | Trees | BST, AVL rotations, Segment Tree | Python | ✅ Done |
 
 Every file has built-in tests: Python files use `assert` and print `All tests passed!`.
@@ -25,6 +26,7 @@ Every file has built-in tests: Python files use `assert` and print `All tests pa
 AlgorithmsCoursework/
 ├── sorting/         # 8 algorithms, each as .cpp + .py
 ├── searching/       # linear, binary, interpolation (.cpp + .py)
+├── graphs/          # traversal.py, shortest_paths.py, mst.py
 ├── trees/           # bst.py, avl.py, segment_tree.py
 └── README.md
 ```
@@ -62,6 +64,7 @@ python graphs/shortest_paths.py
 | Linear Search | O(1) | O(n) | O(n) | O(1) | — |
 | Binary Search | O(1) | O(log n) | O(log n) | O(1) | — |
 | Interpolation Search | O(1) | O(log log n) | O(n) | O(1) | — |
+| Dijkstra | — | O((V+E) log V) | O((V+E) log V) | O(V) | — |
 
 ---
 
