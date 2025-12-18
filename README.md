@@ -14,6 +14,7 @@
 | Sorting | Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix | C++ & Python | ✅ Done |
 | Searching | Linear, Binary, Interpolation | C++ & Python | ✅ Done |
 | Graph | BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, Kruskal, Prim | Python | ✅ Done |
+| Dynamic Programming | 0/1 Knapsack, LCS, LIS, Matrix Chain | Python | ✅ Done |
 | String | KMP, Rabin-Karp, Z-algorithm | Python | ✅ Done |
 | Trees | BST, AVL rotations, Segment Tree | Python | ✅ Done |
 
@@ -28,6 +29,7 @@ AlgorithmsCoursework/
 ├── sorting/         # 8 algorithms, each as .cpp + .py
 ├── searching/       # linear, binary, interpolation (.cpp + .py)
 ├── graphs/          # traversal.py, shortest_paths.py, mst.py
+├── dp/              # classic_dp.py
 ├── strings/         # string_matching.py
 ├── trees/           # bst.py, avl.py, segment_tree.py
 └── README.md
