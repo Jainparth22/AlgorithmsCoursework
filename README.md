@@ -17,6 +17,7 @@
 | Dynamic Programming | 0/1 Knapsack, LCS, LIS, Matrix Chain | Python | ✅ Done |
 | String | KMP, Rabin-Karp, Z-algorithm | Python | ✅ Done |
 | Trees | BST, AVL rotations, Segment Tree | Python | ✅ Done |
+| Backtracking | N-Queens, Sudoku, Subset Sum | Python | ✅ Done |
 
 Every file has built-in tests: Python files use `assert` and print `All tests passed!`.
 
@@ -32,6 +33,7 @@ AlgorithmsCoursework/
 ├── dp/              # classic_dp.py
 ├── strings/         # string_matching.py
 ├── trees/           # bst.py, avl.py, segment_tree.py
+├── backtracking/    # backtracking.py
 └── README.md
 ```
 
